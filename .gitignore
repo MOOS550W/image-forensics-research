@@ -1,0 +1,23 @@
+# 研究原文和个人阅读记录保留在使用者本机
+.DS_Store
+Thumbs.db
+*.pdf
+*.env
+.env*
+*.pem
+*.key
+*.log
+*.bak
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+论文库/
+补充原文/
+*笔记*.json
+*备份*.json
+*收藏*.json
+*笔记*.md
+*笔记*.csv
+个人资料/

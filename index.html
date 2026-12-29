@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>图像取证研究台</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <p><a href="./图像取证研究台.html" id="entry">打开图像取证研究台</a></p>
+  <script>
+    const entry = document.getElementById('entry');
+    const destination = new URL(entry.getAttribute('href'), location.href);
+    destination.hash = location.hash;
+    location.replace(destination.href);
+  </script>
+</body>
+</html>
